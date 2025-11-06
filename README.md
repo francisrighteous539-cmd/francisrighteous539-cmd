@@ -35,6 +35,8 @@ Creating unique themes, plugins, and websites that bring ideas to life with styl
 | 🍕 **Restaurant Website** | Modern restaurant landing page using custom WordPress theme | [View Repo](#) |
 | 🔌 **My Projects Plugin** | Displays portfolio projects with custom CPT + shortcode | [View Repo](#) |
 | 📨 **Secure Contact Plugin** | Adds a contact form with spam protection | [View Repo](#) |
+| 🌐 ** Working on more projects currently**
+
 
 ---
 
