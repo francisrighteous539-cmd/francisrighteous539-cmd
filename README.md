@@ -12,14 +12,14 @@ Creating unique themes, plugins, and websites that bring ideas to life with styl
   -  **Secure Contact Form Plugin**
   -  **My Projects Plugin** (custom project showcase for portfolios)
 -  Designed a complete **Restaurant Website** theme in WordPress
--   Working on more projects now
+- ##  Working on more projects right now!!!
 
 ---
 ###  Tech Stack
 
 | Category | Tools & Technologies |
 |-----------|----------------------|
-|  **Languages** | PHP, JavaScript (ES6+), HTML5, CSS3 |
+|  **Languages** | PHP(laragon), JavaScript (ES6+), HTML5, CSS3 |
 |  **CMS / Page Builders** | WordPress, Elementor |
 |  **Core Skills** | Theme & Plugin Development, Custom Post Types (CPT), REST API, ACF |
 |  **Development Tools** | VS Code, LocalWP, XAMPP, phpMyAdmin |
@@ -37,15 +37,14 @@ Creating unique themes, plugins, and websites that bring ideas to life with styl
 | 📨 **Secure Contact Plugin** | Adds a contact form with spam protection | [View Repo](#) |
 | 🌐 ** Working on more projects currently**
 
-
 ---
 
 ### 📫 Connect With Me
--  [Upwork Profile](#)
--  [LinkedIn](#)
--  [Contra](#)
--  Email: your@email.com
+- [🔗 Upwork Profile](https://www.upwork.com/freelancers/~01c7ea715df4b3409f?companyReference=1899410009349615053&mp_source=share)
+- [💼 LinkedIn Profile](https://www.linkedin.com/in/righteous-francis-477b13358?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
+- 📧 Email:francisrighteous539@gmail.com
 
 ---
 
-> *“Code with clarity, design with purpose.”*
+> *I code with clarity and design with purpose.*
+> LETS GET TO WORK!!
